@@ -34,18 +34,20 @@ export default function Contact() {
     setError("");
 
     const templateParams = {
-      from_name: fullName,
-      from_email: email,
-      contact_number: contactNumber,
+      from: "FGFC",          // <-- fixed sender name
+      fullname: fullName,
+      email: email,
+      contactnumber: contactNumber,
       message: message,
     };
 
+
     try {
       await emailjs.send(
-        "service_26qsucv",
-        "template_4fjquv4",
+        "service_aa2xmwg",
+        "template_2gwv2xh",
         templateParams,
-        "YwkNM39waHhwckF9h"
+        "vvnuJTchn7M77W_h_"
       );
 
       setShowSuccess(true);
