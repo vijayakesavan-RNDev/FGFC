@@ -35,7 +35,7 @@ export default function TrainingGrounds() {
                         <tr className="bg-[#E0E0E0] border-b border-[#BDBDBD] border-dotted">
                             <td className="p-4 border-r border-[#BDBDBD] border-dotted">Chennai</td>
                             <td className="p-4 border-r border-[#BDBDBD] border-dotted">Porur</td>
-                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">Eleven Seven</td>
+                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">Turf Hub</td>
                             <td className="p-4 border-r border-[#BDBDBD] border-dotted">
                                 5 to 18 years <br />
                                 (All Age Groups)
@@ -50,8 +50,8 @@ export default function TrainingGrounds() {
                         {/* ROW 2 */}
                         <tr className="bg-white border-b border-[#BDBDBD] border-dotted">
                             <td className="p-4 border-r border-[#BDBDBD] border-dotted">Chennai</td>
-                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">Kovur</td>
-                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">S2 Turf</td>
+                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">Anna Nagar</td>
+                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">Nutmeg</td>
                             <td className="p-4 border-r border-[#BDBDBD] border-dotted">
                                 5 to 18 years <br />
                                 (All Age Groups)
@@ -66,22 +66,6 @@ export default function TrainingGrounds() {
                         {/* ROW 3 */}
                         <tr className="bg-[#E0E0E0] border-b border-[#BDBDBD] border-dotted">
                             <td className="p-4 border-r border-[#BDBDBD] border-dotted">Chennai</td>
-                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">Anakaputhur</td>
-                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">SS Sports Village</td>
-                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">
-                                5 to 18 years <br />
-                                (All Age Groups)
-                            </td>
-                            <td className="p-4">
-                                Weekday Mornings <br />
-                                Weekday Evenings <br />
-                                Weekend Mornings
-                            </td>
-                        </tr>
-
-                        {/* ROW 4 */}
-                        <tr className="bg-white border-b border-[#BDBDBD] border-dotted">
-                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">Chennai</td>
                             <td className="p-4 border-r border-[#BDBDBD] border-dotted">Vanagaram</td>
                             <td className="p-4 border-r border-[#BDBDBD] border-dotted">Go Sports Turf</td>
                             <td className="p-4 border-r border-[#BDBDBD] border-dotted">
@@ -94,6 +78,22 @@ export default function TrainingGrounds() {
                                 Weekend Mornings
                             </td>
                         </tr>
+
+                        {/* ROW 4 */}
+                        {/* <tr className="bg-white border-b border-[#BDBDBD] border-dotted">
+                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">Chennai</td>
+                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">Vanagaram</td>
+                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">Go Sports Turf</td>
+                            <td className="p-4 border-r border-[#BDBDBD] border-dotted">
+                                5 to 18 years <br />
+                                (All Age Groups)
+                            </td>
+                            <td className="p-4">
+                                Weekday Mornings <br />
+                                Weekday Evenings <br />
+                                Weekend Mornings
+                            </td>
+                        </tr> */}
 
                     </tbody>
                 </table>

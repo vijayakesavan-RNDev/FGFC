@@ -36,11 +36,16 @@ export default function Home() {
           <h1 className="text-[#10487B] text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:tracking-[-0.033em] max-w-[720px]">
             Why Join First Goal FC?
           </h1>
+          <h2 className="text-[#10487B] text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:tracking-[-0.033em] max-w-[720px]">
+            Why Choose First Goal FC Football Academy?
+          </h2>
           <p className="text-base font-normal leading-normal max-w-[720px]">
-            First Goal Football Club (FGFC) is a community-driven football club
-            dedicated to nurturing young talent and promoting grassroots football.
-            With a strong focus on youth development, FGFC offers structured training,
-            expert coaching, and competitive opportunities to shape all-rounders.
+            First Goal Football Club (FGFC) is a football academy in Chennai
+            dedicated to nurturing young football talent and promoting
+            grassroots football. We provide structured football coaching,
+            professional guidance, skill development and competitive
+            opportunities to help children and aspiring players grow
+            both on and off the field.
           </p>
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-4 mt-20">
@@ -48,7 +53,7 @@ export default function Home() {
             <div className="text-[#10487B] text-4xl">
               <FaUsers />
             </div>
-            <h2 className="text-base font-bold leading-tight mt-2">Expert Coaching</h2>
+            <h2 className="text-base font-bold leading-tight mt-2">	Professional Football Coaching</h2>
             <p className="text-sm font-normal text-gray-600 mt-1">
               Benefit from structured training and expert guidance to develop your skills.
             </p>
